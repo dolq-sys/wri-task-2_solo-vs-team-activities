@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Task 2 – Team vs Solo</title>
+<meta name="claude:search" content="An IELTS Writing Task 2 self-study page on whether group activities teach more important life skills than solo activities. Students analyse the prompt, learn and practise vocabulary, hunt grammar errors, translate and order sentences, study two model essays sentence by sentence, then write their own essay in a box that blocks copy and paste, turns off spell-check and counts words. Light pastel learning workbook with star rewards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, focused study workbook for one student (Bi), addressed as "con".
+   IDEA: a printed IELTS workbook with tabbed chapters and sticky notes from Thầy.
+   PICTURE: flat SVG of one figure alone vs a small team, on the hero band.
+   COLOUR and TYPE: white ground, pastel fields green/orange/yellow/blue/pink; Bricolage Grotesque + Be Vietnam Pro.
+   LAYOUT: sticky chapter tabs, one column of cards, two panes in sample analysis. */
+:root{color-scheme:light;--bg:#fff;--ink:#1d2433;--mut:#5b6476;--line:#e6e9ef;--g:#4E9A6B;--o:#EE7D45;--y:#F6BE4A;--b:#4A93D6;--p:#EA7486;--gS:#e6f3ea;--oS:#fdeee5;--yS:#fdf5e0;--bS:#e5f0fa;--pS:#fce9ec}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;-webkit-user-select:none;user-select:none}
+input,textarea{-webkit-user-select:text;user-select:text}
+h1,h2,h3{font-family:"Bricolage Grotesque","Be Vietnam Pro",sans-serif;line-height:1.1;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,14px)}
+.card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:clamp(16px,2.6vw,28px);margin:18px 0}
+.pill{display:inline-block;background:var(--y);color:#3d2a00;font-weight:700;font-size:13px;border-radius:99px;padding:3px 12px;margin-bottom:8px}
+.btn{border:0;border-radius:14px;padding:11px 20px;font-weight:700;background:var(--b);color:#fff;min-height:44px}
+.btn.alt{background:#eef1f6;color:var(--ink)}.btn.g{background:var(--g)}.btn.o{background:var(--o)}
+.btn:focus-visible,.opt:focus-visible,.tok:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.note{background:var(--yS);border-radius:16px;padding:14px 18px;border-left:0}
+.vn{color:var(--mut);font-size:15.5px}
+.hide{display:none!important}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2433;color:#fff;padding:12px 20px;border-radius:14px;font-weight:600;z-index:99;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.shake{animation:shake .3s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:2px solid var(--line);backdrop-filter:blur(6px)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-block:8px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;overflow-x:auto;flex:1}
+.tab{border:0;background:#f1f3f7;border-radius:12px;padding:8px 14px;font-weight:600;white-space:nowrap;min-height:44px;color:var(--ink)}
+.tab b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#fff;margin-right:6px;font-size:13px}
+.tab.on{background:var(--b);color:#fff}.tab.on b{color:var(--b)}
+.stars{display:flex;align-items:center;gap:6px;font-weight:800;font-family:"Bricolage Grotesque";font-size:22px;background:var(--yS);padding:4px 14px;border-radius:99px}
+.hero{background:var(--bS)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:28px}
+.hero h1{font-size:clamp(30px,4.4vw,50px)}
+.hero svg{width:100%;height:auto;max-height:260px}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="top"><div class="wrap">
+  <nav class="tabs" id="tabs"></nav>
+  <div class="stars" title="Stars"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21.1l1.5-7L2 9.3l7-.8z" fill="#F6BE4A" stroke="#d99a12" stroke-width="1.2"/></svg><span id="starN">0</span></div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="pill">IELTS Writing Task 2 · Opinion essay</span>
+    <h1>Team or solo: which teaches more for life?</h1>
+    <p style="margin:0">Con đi lần lượt 5 chặng: đọc kỹ đề → học từ vựng → luyện ngữ pháp → phân tích 2 bài mẫu → tự viết bài. Mỗi câu đúng con được 1 ngôi sao.</p>
+  </div>
+  <svg viewBox="0 0 420 240" aria-label="One person working alone and a team working together">
+    <ellipse cx="105" cy="214" rx="78" ry="10" fill="#c9dff3"/><ellipse cx="300" cy="214" rx="112" ry="10" fill="#c9dff3"/>
+    <rect x="50" y="150" width="110" height="12" rx="6" fill="#EE7D45"/><rect x="62" y="162" width="8" height="50" fill="#d76a35"/><rect x="140" y="162" width="8" height="50" fill="#d76a35"/>
+    <circle cx="105" cy="78" r="22" fill="#f4c7a1"/><path d="M83 74c0-16 44-20 44 0-8-6-30-8-44 0z" fill="#3b2b25"/>
+    <rect x="82" y="100" width="46" height="52" rx="16" fill="#4E9A6B"/><rect x="88" y="134" width="44" height="18" rx="4" fill="#fff" stroke="#1d2433" stroke-width="2"/>
+    <circle cx="160" cy="70" r="14" fill="#F6BE4A"/><path d="M160 60v10l7 4" stroke="#1d2433" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <rect x="220" y="150" width="170" height="12" rx="6" fill="#4A93D6"/><rect x="232" y="162" width="8" height="50" fill="#3a7cbc"/><rect x="370" y="162" width="8" height="50" fill="#3a7cbc"/>
+    <g><circle cx="250" cy="86" r="18" fill="#e8b48c"/><rect x="230" y="104" width="40" height="46" rx="14" fill="#EA7486"/></g>
+    <g><circle cx="305" cy="74" r="20" fill="#f4c7a1"/><path d="M285 70c2-18 38-20 40 0-10-6-28-6-40 0z" fill="#1d2433"/><rect x="283" y="94" width="44" height="56" rx="15" fill="#F6BE4A"/></g>
+    <g><circle cx="360" cy="86" r="18" fill="#c98f66"/><rect x="340" y="104" width="40" height="46" rx="14" fill="#4E9A6B"/></g>
+    <rect x="270" y="132" width="70" height="20" rx="4" fill="#fff" stroke="#1d2433" stroke-width="2"/>
+    <path d="M268 50q37-26 74 0" stroke="#EE7D45" stroke-width="3" fill="none" stroke-dasharray="5 6"/>
+    <text x="105" y="236" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2433" font-family="Be Vietnam Pro">solo</text>
+    <text x="305" y="236" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2433" font-family="Be Vietnam Pro">team</text>
+  </svg>
+</div></section>
+
+<main class="wrap">
+
+<!-- ============ STEP 1 ============ -->
+<style>
+.prompt{font-family:"Bricolage Grotesque";font-size:clamp(22px,3vw,32px);line-height:1.35;font-weight:600}
+.chunk{border:0;background:none;padding:2px 4px;border-radius:8px;border-bottom:4px solid var(--c);font:inherit;color:inherit}
+.chunk.on{background:var(--cs)}
+.anal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.anal div{border-radius:16px;padding:14px 16px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.para{border-radius:16px;padding:14px 18px;margin:8px 0}
+.para h4{margin:0 0 4px;font-size:16px}
+.para ul{margin:4px 0 0;padding-left:20px}
+.seg{display:inline-flex;background:#f1f3f7;border-radius:14px;padding:4px;gap:4px;margin-bottom:10px}
+.seg button{border:0;background:none;border-radius:10px;padding:8px 14px;font-weight:600;min-height:40px}
+.seg button.on{background:#fff;box-shadow:0 1px 4px #0001}
+</style>
+<section id="s1" class="step">
+  <div class="card">
+    <span class="pill">Step 1 · The question</span>
+    <h2>Read the task slowly</h2>
+    <p class="vn">Con bấm vào từng phần gạch chân để xem phân tích.</p>
+    <p class="prompt">
+      <button class="chunk" style="--c:var(--g);--cs:var(--gS)" data-k="0">Group or team activities</button>
+      <button class="chunk" style="--c:var(--o);--cs:var(--oS)" data-k="1">can teach more important skills for life</button>
+      <button class="chunk" style="--c:var(--b);--cs:var(--bS)" data-k="2">than those activities which are done alone.</button><br>
+      <button class="chunk" style="--c:var(--p);--cs:var(--pS)" data-k="3">To what extent do you agree or disagree?</button>
+    </p>
+    <div class="anal">
+      <div class="hide" id="k0" style="background:var(--gS)"><b>Topic A – group activities</b><br>Hoạt động nhóm: làm dự án nhóm, chơi thể thao đồng đội, câu lạc bộ, thuyết trình nhóm…<br><i>Paraphrase:</i> team-based activities, collaborative activities</div>
+      <div class="hide" id="k1" style="background:var(--oS)"><b>The claim – "more important"</b><br>Đề không hỏi hoạt động nhóm có tốt không, mà hỏi kỹ năng nó dạy có <u>quan trọng hơn</u> không. Bài viết bắt buộc phải <b>so sánh</b>.<br><i>Paraphrase:</i> life skills, essential skills, valuable skills</div>
+      <div class="hide" id="k2" style="background:var(--bS)"><b>Topic B – solo activities</b><br>Tự học, đọc sách, luyện đàn, chạy bộ một mình, dự án cá nhân…<br><i>Paraphrase:</i> individual activities, solo activities, independent pursuits</div>
+      <div class="hide" id="k3" style="background:var(--pS)"><b>Task type – opinion essay</b><br>Con phải chọn <b>một phía rõ ràng</b> (agree hoặc disagree) và giữ nguyên từ mở bài đến kết bài. Không viết "partly agree" – giám khảo sẽ thấy quan điểm của con không rõ.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="pill">Check</span>
+    <h3>Do you really understand the task?</h3>
+    <div id="mcq1"></div>
+  </div>
+
+  <div class="card">
+    <span class="pill">Two ways to plan</span>
+    <h3>Outlines from Thầy</h3>
+    <div class="seg" id="olSeg"><button class="on" data-o="1">Outline 1 – dễ làm nhất</button><button data-o="2">Outline 2 – sâu hơn</button></div>
+    <div id="ol1">
+      <p class="vn" style="margin-top:0">Quan điểm: <b>Agree</b> – nhượng bộ hoạt động cá nhân ở Body 1, khẳng định hoạt động nhóm quan trọng hơn ở Body 2.</p>
+      <div class="grid2">
+        <div class="para" style="background:var(--oS)"><h4>Body 1 – individual activities (concession)</h4>Các hoạt động cá nhân đóng vai trò quan trọng trong việc hình thành những kỹ năng sống thiết yếu.<ul><li>MI 1: rèn luyện sự tự giác kỷ luật (self-discipline)</li><li>MI 2: tăng khả năng tự chủ trong quyết định (autonomy)</li></ul></div>
+        <div class="para" style="background:var(--gS)"><h4>Body 2 – team-based activities (main side)</h4>Tuy nhiên, hoạt động nhóm quan trọng hơn vì nâng cao kỹ năng hợp tác và thích nghi.<ul><li>MI 1: phối hợp với người khác → rất cần trong môi trường việc làm tương lai</li><li>MI 2: con người linh hoạt, dễ thích nghi hơn</li></ul></div>
+      </div>
+    </div>
+    <div id="ol2" class="hide">
+      <p class="vn" style="margin-top:0">Reflect sâu hơn: mỗi loại hoạt động phát triển một <b>nhóm năng lực khác nhau</b>.</p>
+      <div class="grid2">
+        <div class="para" style="background:var(--oS)"><h4>Body 1 – individual activities</h4>Giúp con người hiểu bản thân và có "nội lực" tâm lý để đối mặt thử thách.<ul><li>MI 1: Self-awareness → hiểu rõ bản thân → quyết định phù hợp với năng lực và mục tiêu</li><li>MI 2: Resilience → tự đối mặt với thất bại → khả năng phục hồi, không dễ bỏ cuộc</li></ul></div>
+        <div class="para" style="background:var(--gS)"><h4>Body 2 – team-based activities</h4>Rèn năng lực giao tiếp giúp duy trì quan hệ lành mạnh và hoạt động hiệu quả trong xã hội.<ul><li>MI 1: Empathy → hiểu quan điểm, cảm xúc người khác → quan hệ xã hội lành mạnh</li><li>MI 2: Conflict resolution → xử lý bất đồng, thương lượng, thỏa hiệp</li></ul></div>
+      </div>
+      <div class="note" style="margin-top:12px"><b>Thầy lưu ý:</b> đừng mặc định hoạt động nhóm <i>luôn</i> tạo ra kỹ năng tốt hơn. Nhóm làm việc kém có thể khiến một số thành viên ỷ lại hoặc né trách nhiệm. Con dùng cách nói có điều kiện: <b>when properly structured</b>, <b>when participants are actively involved</b>.</div>
+    </div>
+  </div>
+  <div style="text-align:right"><button class="btn" data-go="s2">Next: Vocabulary →</button></div>
+</section>
+
+<!-- ============ STEP 2 ============ -->
+<style>
+.vcard{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;text-align:center;padding:10px 0}
+.vw{font-family:"Bricolage Grotesque";font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.05}
+.ipa{color:var(--b);font-weight:600}
+.vex{font-size:19px;max-width:760px;margin:6px auto;background:#f7f8fb;border-radius:16px;padding:14px 18px;text-align:left}
+.vex b{background:var(--yS);padding:0 4px;border-radius:6px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:10px 0}
+.opt{border:2px solid var(--line);background:#fff;border-radius:14px;padding:12px 16px;text-align:left;font-weight:500;min-height:48px;color:var(--ink)}
+.opt:hover{border-color:var(--b)}
+.opt.ok{background:var(--gS);border-color:var(--g);font-weight:700}
+.opt.no{background:var(--pS);border-color:var(--p);opacity:.55}
+.vdone{background:var(--gS);border-radius:14px;padding:10px 16px;font-weight:600}
+.dots{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:8px}
+.dots i{width:12px;height:12px;border-radius:50%;background:#dfe3ea}.dots i.ok{background:var(--g)}.dots i.cur{outline:2px solid var(--b)}
+.q{border-top:2px dashed var(--line);padding:16px 0}
+.q:first-child{border-top:0}
+.qt{font-weight:600;font-size:18px}
+.why{background:var(--gS);border-radius:12px;padding:10px 14px;margin-top:6px;font-size:15.5px}
+.inl{font:inherit;font-size:17px;border:2px solid var(--line);border-radius:12px;padding:8px 12px;min-height:44px;width:min(260px,100%)}
+.inl.ok{border-color:var(--g);background:var(--gS)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+</style>
+<section id="s2" class="step hide">
+  <div class="card">
+    <span class="pill">Step 2 · Learn</span>
+    <h2>Words from the two samples</h2>
+    <p class="vn" style="margin-top:0">Đọc câu ví dụ → đoán nghĩa → chọn nghĩa tiếng Việt đúng. Đúng rồi thì con ghi từ vào vở nhé.</p>
+    <div id="vbox"></div>
+    <div class="row" style="justify-content:center"><button class="btn alt" id="vPrev">← Previous</button><span id="vNum" style="font-weight:700"></span><button class="btn" id="vNext">Next →</button></div>
+    <div class="dots" id="vDots"></div>
+  </div>
+  <div class="card">
+    <span class="pill">Practice 1</span>
+    <h3>Choose the best word for each context</h3>
+    <div id="gapQ"></div>
+  </div>
+  <div class="card">
+    <span class="pill">Practice 2</span>
+    <h3>Word form – type the correct form</h3>
+    <p class="vn" style="margin-top:0">Gõ dạng đúng của từ trong ngoặc, rồi nhấn Enter.</p>
+    <div id="wfQ"></div>
+  </div>
+  <div style="text-align:right"><button class="btn" data-go="s3">Next: Grammar →</button></div>
+</section>
+
+<!-- ============ STEP 3 ============ -->
+<style>
+.gcard{border-radius:18px;padding:18px 20px;margin:12px 0}
+.gcard .ex{font-size:19px;background:#fff;border-radius:12px;padding:10px 14px;margin:8px 0}
+.gcard .ex u{text-decoration-thickness:3px;text-underline-offset:4px}
+.formula{font-family:"Bricolage Grotesque";font-weight:700;font-size:19px;background:#fff;border:2px dashed var(--ink);border-radius:12px;padding:10px 14px;margin:8px 0}
+.tok{border:0;background:#f1f3f7;border-radius:8px;padding:5px 8px;margin:3px 2px;font:inherit;font-size:18px;color:var(--ink);min-height:40px}
+.tok:hover{background:var(--bS)}.tok.err{background:var(--pS);text-decoration:line-through}.tok.wrong{background:var(--pS)}.tok.fixed{background:var(--gS);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600;background:#f1f3f7}
+.chip.ok{background:var(--gS);color:#2c6a44}
+.tr{width:100%;min-height:96px;font:inherit;font-size:17px;border:2px solid var(--line);border-radius:14px;padding:12px;resize:vertical}
+.model{background:var(--bS);border-radius:12px;padding:10px 14px;margin-top:8px}
+.bank,.line{display:flex;flex-wrap:wrap;gap:6px;min-height:56px;border-radius:14px;padding:8px}
+.line{background:#f7f8fb;border:2px dashed #cfd5df}
+.wc{border:0;background:var(--yS);border-radius:10px;padding:8px 12px;font:inherit;font-weight:600;min-height:44px;color:var(--ink)}
+.line .wc{background:var(--bS)}
+</style>
+<section id="s3" class="step hide">
+  <div class="card">
+    <span class="pill">Step 3 · Structures</span>
+    <h2>Six structures that make the samples sound academic</h2>
+    <p class="vn" style="margin-top:0">Con đọc câu mẫu, tự đoán công thức trước, rồi mới bấm "Show formula".</p>
+    <div id="gList"></div>
+  </div>
+  <div class="card">
+    <span class="pill">Practice A</span>
+    <h3>Error hunt</h3>
+    <p class="vn" style="margin-top:0">Mỗi câu có đúng 1 từ sai. Con bấm vào từ sai, rồi gõ từ sửa lại.</p>
+    <div id="ehQ"></div>
+  </div>
+  <div class="card">
+    <span class="pill">Practice B</span>
+    <h3>Translate into English</h3>
+    <p class="vn" style="margin-top:0">Con dịch bằng các cấu trúc và từ vựng vừa học. Bấm "Check" để xem con đã dùng đủ cụm từ khoá chưa.</p>
+    <div id="trQ"></div>
+  </div>
+  <div class="card">
+    <span class="pill">Practice C</span>
+    <h3>Put the words in order</h3>
+    <p class="vn" style="margin-top:0">Bấm thẻ để đưa vào câu, bấm lại để trả về. Dấu câu cũng là một thẻ.</p>
+    <div id="woQ"></div>
+  </div>
+  <div style="text-align:right"><button class="btn" data-go="s4">Next: Sample analysis →</button></div>
+</section>
+
+<!-- ============ STEP 4 ============ -->
+<style>
+.ana{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:860px){.ana{grid-template-columns:1fr}}
+.essay p{margin:0 0 14px;line-height:1.85;font-size:17.5px}
+.plab{display:block;font-size:12.5px;font-weight:700;color:var(--mut);margin-bottom:2px}
+.sen{cursor:pointer;border-radius:6px;padding:1px 2px;transition:background .15s}
+.sen:hover{background:#f1f3f7}.sen.sel{background:var(--bS);box-shadow:0 0 0 2px var(--b)}
+.essay.fn .sen{border-bottom:3px solid var(--fc)}
+.essay mark.v{background:transparent;color:inherit}.essay.hv mark.v{background:var(--yS);border-radius:4px;font-weight:600}
+.essay mark.l{background:transparent;color:inherit}.essay.hl mark.l{background:var(--pS);border-radius:4px;font-weight:700}
+.side{position:sticky;top:84px;background:#f7f8fb;border-radius:18px;padding:18px}
+.ftag{display:inline-block;border-radius:99px;padding:3px 12px;font-weight:700;font-size:14px;color:#fff;margin-bottom:8px}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.legend span{font-size:13px;font-weight:600;border-bottom:3px solid var(--fc);padding:0 4px}
+.tg{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.tg label{display:flex;align-items:center;gap:6px;background:#f1f3f7;border-radius:12px;padding:8px 12px;font-weight:600;font-size:15px;cursor:pointer;min-height:44px}
+.tg input{width:18px;height:18px}
+table.cmp{width:100%;border-collapse:collapse;font-size:15.5px}
+table.cmp th,table.cmp td{border-bottom:2px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+table.cmp th{background:#f7f8fb}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:700}}
+</style>
+<section id="s4" class="step hide">
+  <div class="card">
+    <span class="pill">Step 4 · Model essays</span>
+    <h2 id="smTitle">Sample 1 – Thầy Độ (Agree)</h2>
+    <div class="seg" id="smSeg"><button class="on" data-s="0">Sample 1 – Thầy Độ</button><button data-s="1">Sample 2 – IELTS 1984</button><button data-s="2">Compare</button></div>
+    <div id="smBody">
+      <div class="tg">
+        <label><input type="checkbox" id="tFn" checked> Sentence functions</label>
+        <label><input type="checkbox" id="tV"> Target vocabulary</label>
+        <label><input type="checkbox" id="tL"> Linkers</label>
+      </div>
+      <div class="legend" id="legend"></div>
+      <div class="ana">
+        <div class="essay fn" id="essay"></div>
+        <aside class="side" id="side"><b>Click any sentence</b><p class="vn">Con bấm vào một câu bất kỳ để xem chức năng của câu đó và nghĩa tiếng Việt.</p></aside>
+      </div>
+      <div class="card" style="margin-bottom:0"><span class="pill">Check</span><h3>Questions on this sample</h3><div id="smQ"></div></div>
+    </div>
+    <div id="cmpBody" class="hide">
+      <table class="cmp stack">
+        <thead><tr><th></th><th>Sample 1 – Thầy Độ</th><th>Sample 2 – IELTS 1984</th></tr></thead>
+        <tbody>
+          <tr><td><b>Position</b></td><td>Agree: team activities teach more valuable skills ("I largely agree")</td><td>Disagree: solo activities are <i>equally</i> valuable, so team ones are not "more important"</td></tr>
+          <tr><td><b>Body 1</b></td><td>Concession: solo → self-discipline, autonomy in decisions</td><td>Concession: team → cooperation, adaptability</td></tr>
+          <tr><td><b>Body 2</b></td><td>Main side: team → collaboration (career), adaptability</td><td>Main side: solo → self-discipline, decision-making</td></tr>
+          <tr><td><b>Support</b></td><td>Explanation → result → link to work/life</td><td>Main idea → concrete school example → result</td></tr>
+          <tr><td><b>Thesis</b></td><td>While I acknowledge that…, I largely agree that…</td><td>While I understand the rationale of…, I believe that…</td></tr>
+        </tbody>
+      </table>
+      <div class="note" style="margin-top:14px"><b>Con nhận ra không?</b> Hai bài dùng <u>cùng 4 ý</u> (self-discipline, autonomy, collaboration, adaptability) nhưng đứng ở hai phía ngược nhau. Điều quyết định quan điểm là con đặt ý nào ở Body 2 và câu thesis con viết thế nào. Dù chọn phía nào, con giữ quan điểm nhất quán từ mở bài đến kết bài.</div>
+    </div>
+  </div>
+  <div style="text-align:right"><button class="btn" data-go="s5">Next: Write your essay →</button></div>
+</section>
+
+<!-- ============ STEP 5 ============ -->
+<style>
+.wgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+@media(max-width:900px){.wgrid{grid-template-columns:1fr}}
+.essayBox{width:100%;min-height:460px;font:inherit;font-size:18px;line-height:1.75;border:2px solid var(--line);border-radius:18px;padding:18px;resize:vertical}
+.essayBox:focus,.tr:focus,.inl:focus,.plan input:focus,#stName:focus{outline:3px solid var(--bS);border-color:var(--b)}
+.meter{background:#eef1f6;border-radius:99px;height:14px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--o);width:0;transition:width .3s}
+.big{font-family:"Bricolage Grotesque";font-size:48px;font-weight:800;line-height:1}
+.plan{display:grid;gap:8px}
+.plan label{font-size:14px;font-weight:700;color:var(--mut)}
+.plan input,#stName{font:inherit;font-size:16px;border:2px solid var(--line);border-radius:12px;padding:9px 12px;width:100%;min-height:44px}
+.ck{list-style:none;padding:0;margin:0}
+.ck li{padding:6px 0 6px 30px;position:relative;font-size:15.5px}
+.ck li::before{content:"";position:absolute;left:0;top:8px;width:20px;height:20px;border-radius:6px;border:2px solid #cfd5df}
+.ck li.ok::before{background:var(--g);border-color:var(--g)}
+.lock{display:flex;gap:10px;align-items:center;background:var(--pS);border-radius:14px;padding:10px 14px;font-size:15px;font-weight:600}
+</style>
+<section id="s5" class="step hide">
+  <div class="card">
+    <span class="pill">Step 5 · Write</span>
+    <h2>Now it's your turn</h2>
+    <div class="lock"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b2384d" stroke-width="2.2"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>Copy/paste bị khoá, không có gợi ý chính tả hay ngữ pháp. Con tự gõ từng chữ nhé – sai thì mình sửa sau.</div>
+    <p class="prompt" style="font-size:20px;margin:14px 0">Group or team activities can teach more important skills for life than those activities which are done alone. To what extent do you agree or disagree?</p>
+    <div class="row" style="margin-bottom:12px"><label for="stName" style="font-weight:700">Your name</label><input id="stName" style="max-width:320px"></div>
+    <details class="card" style="margin:0 0 16px" open>
+      <summary style="font-weight:700;cursor:pointer;min-height:32px">Plan first (5 minutes)</summary>
+      <div class="plan" style="margin-top:10px">
+        <label for="p0">My position (agree / disagree)</label><input id="p0">
+        <label for="p1">Body 1 – topic sentence</label><input id="p1">
+        <label for="p2">Body 1 – main ideas</label><input id="p2">
+        <label for="p3">Body 2 – topic sentence</label><input id="p3">
+        <label for="p4">Body 2 – main ideas</label><input id="p4">
+      </div>
+    </details>
+    <div class="wgrid">
+      <div>
+        <textarea id="essayBox" class="essayBox" aria-label="Your essay"></textarea>
+        <div class="row" style="margin-top:10px"><button class="btn g" id="copyEs">Copy bài để gửi Thầy</button><button class="btn alt" id="clrEs">Clear</button><span class="vn" id="saved"></span></div>
+      </div>
+      <aside class="side">
+        <div class="big" id="wN">0</div><div style="font-weight:600;margin-bottom:6px">words · aim for 250–300</div>
+        <div class="meter"><i id="wBar"></i></div>
+        <div class="row" style="margin:14px 0 4px;justify-content:space-between"><div><div class="big" id="tm" style="font-size:36px">40:00</div><div class="vn">40-minute timer</div></div><button class="btn o" id="tmBtn">Start</button></div>
+        <h3 style="margin-top:16px;font-size:18px">Self-check</h3>
+        <ul class="ck" id="ck"></ul>
+        <h3 style="margin-top:14px;font-size:18px">Target words used: <span id="vU">0</span></h3>
+        <div class="chips" id="vChips"></div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+<div style="height:40px"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>s.toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9' -]/g," ").replace(/\s+/g," ").trim();
+const store={get(k,d){try{const v=localStorage.getItem("t2tvs_"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("t2tvs_"+k,JSON.stringify(v))}catch(e){}}};
+
+/* ---------- sound + stars ---------- */
+let AC=null;
+function tone(f,t0,d,type,vol){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=type||"sine";o.frequency.value=f;g.gain.setValueAtTime(vol||.18,AC.currentTime+t0);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+t0+d);o.connect(g).connect(AC.destination);o.start(AC.currentTime+t0);o.stop(AC.currentTime+t0+d)}catch(e){}}
+const ting=()=>{tone(1318,0,.35);tone(1760,.09,.45)};
+const oops=()=>{tone(330,0,.18,"triangle",.2);tone(247,.15,.3,"triangle",.2)};
+const win=()=>{[523,659,784,1047].forEach((f,i)=>tone(f,i*.1,.3,"square",.08))};
+let stars=store.get("stars",0);
+const starN=$("#starN");starN.textContent=stars;
+function star(n){stars+=n||1;starN.textContent=stars;store.set("stars",stars)}
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2200)}
+
+/* ---------- tabs ---------- */
+const steps=[["s1","The question"],["s2","Vocabulary"],["s3","Grammar"],["s4","Samples"],["s5","Write"]];
+$("#tabs").innerHTML=steps.map((s,i)=>`<button class="tab" data-go="${s[0]}"><b>${i+1}</b>${s[1]}</button>`).join("");
+function go(id){$$(".step").forEach(s=>s.classList.toggle("hide",s.id!==id));$$(".tab").forEach(t=>t.classList.toggle("on",t.dataset.go===id));store.set("step",id);window.scrollTo({top:0,behavior:"smooth"})}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
+
+/* ---------- MCQ engine (retry until correct) ---------- */
+function mcq(box,items,doShuffle){
+  const list=doShuffle?shuf(items):items;
+  box.innerHTML=list.map((it,i)=>`<div class="q" data-i="${i}"><div class="qt">${i+1}. ${it.q}</div><div class="opts">${shuf(it.o.map((t,j)=>[t,j])).map(([t,j])=>`<button class="opt" data-j="${j}">${esc(t)}</button>`).join("")}</div><div class="why hide">${it.w||""}</div></div>`).join("");
+  box.addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;const q=b.closest(".q");if(q.dataset.done)return;const it=list[+q.dataset.i];
+    if(+b.dataset.j===(it.a||0)){b.classList.add("ok");q.dataset.done=1;q.querySelectorAll(".opt:not(.ok)").forEach(x=>x.disabled=true);if(it.w)q.querySelector(".why").classList.remove("hide");ting();star()}
+    else{b.classList.add("no","shake");b.disabled=true;oops()}});
+}
+
+/* ---------- STEP 1 ---------- */
+$$(".chunk").forEach(c=>c.addEventListener("click",()=>{c.classList.add("on");$("#k"+c.dataset.k).classList.remove("hide");tone(880,0,.15)}));
+mcq($("#mcq1"),[
+ {q:"What type of essay is this?",o:["Opinion (agree or disagree)","Discussion (both views)","Advantages and disadvantages","Problems and solutions"],w:"\"To what extent do you agree or disagree?\" → opinion essay. Con phải nêu rõ mình đồng ý hay không."},
+ {q:"What exactly does the statement compare?",o:["Life skills from group vs solo activities","Enjoyment of group vs solo hobbies","Cost of team vs individual sports","Time spent in groups vs time alone"],w:"Trọng tâm là <b>skills for life</b> – không phải sở thích, chi phí hay thời gian."},
+ {q:"You write: \"Solo activities are just as valuable as team ones.\" What is your position?",o:["Disagree – team ones are not more important","Agree – team ones are more important","No position – both sides are mentioned","Agree – solo ones are less important"],w:"Đề nói team activities dạy kỹ năng <i>quan trọng hơn</i>. Nếu con cho rằng hai loại ngang nhau, con đang <b>disagree</b> với nhận định đó (đây là cách bài IELTS 1984 làm)."},
+ {q:"Which word in the task must you never ignore?",o:["more important","activities","group","teach"],w:"\"More important\" là phép so sánh – thân bài phải cho thấy vì sao một bên quan trọng hơn (hoặc không hơn)."}
+]);
+$("#olSeg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#olSeg button").forEach(x=>x.classList.toggle("on",x===b));$("#ol1").classList.toggle("hide",b.dataset.o!=="1");$("#ol2").classList.toggle("hide",b.dataset.o!=="2")});
+
+/* ---------- STEP 2: vocab ---------- */
+const V=[
+ ["team-based activities","/ˈtiːm beɪst ækˈtɪvətiz/","noun phrase","I largely agree that <b>team-based activities</b> are more beneficial overall.","hoạt động nhóm","hoạt động ngoại khoá bắt buộc"],
+ ["individual / solo activities","/ˌɪndɪˈvɪdʒuəl/ · /ˈsəʊləʊ/","noun phrase","<b>Solo activities</b> offer equally valuable opportunities for developing essential life skills.","hoạt động cá nhân","hoạt động tập thể quy mô nhỏ"],
+ ["self-discipline","/ˌselfˈdɪsəplɪn/","noun","Undertaking tasks independently helps cultivate <b>self-discipline</b>.","tính tự giác, kỷ luật","sự tự tin vào bản thân"],
+ ["external supervision","/ɪkˈstɜːnl ˌsuːpəˈvɪʒn/","noun phrase","They must overcome difficulties without relying on <b>external supervision</b>.","sự giám sát từ bên ngoài","sự hỗ trợ tài chính bên ngoài"],
+ ["autonomously","/ɔːˈtɒnəməsli/","adverb","Working alone encourages people to make decisions <b>autonomously</b>.","một cách tự chủ","một cách vội vàng"],
+ ["take full responsibility (for)","/teɪk fʊl rɪˌspɒnsəˈbɪləti/","verb phrase","They can make their own judgements and <b>take full responsibility for</b> the consequences.","hoàn toàn chịu trách nhiệm","hoàn toàn đổ lỗi cho người khác"],
+ ["self-reliant","/ˌself rɪˈlaɪənt/","adjective","Individual activities help people become <b>self-reliant</b> and responsible.","tự lập, tự lực","phụ thuộc vào người khác"],
+ ["cultivate","/ˈkʌltɪveɪt/","verb","Undertaking tasks independently helps <b>cultivate</b> self-discipline.","trau dồi, rèn luyện","làm suy yếu dần"],
+ ["collaborative","/kəˈlæbərətɪv/","adjective","These <b>collaborative</b> skills are essential in the workplace.","mang tính hợp tác","mang tính cạnh tranh"],
+ ["coordinate their efforts","/kəʊˈɔːdɪneɪt ˈefəts/","verb phrase","Participants must communicate effectively and <b>coordinate their efforts</b>.","phối hợp nỗ lực","từ bỏ nỗ lực"],
+ ["foster professional development","/ˈfɒstə prəˈfeʃənl dɪˈveləpmənt/","verb phrase","The ability to cooperate can significantly <b>foster professional development</b>.","thúc đẩy phát triển chuyên môn","cản trở phát triển chuyên môn"],
+ ["professional settings","/prəˈfeʃənl ˈsetɪŋz/","noun phrase","Communicating clearly is a valuable skill in <b>professional settings</b>.","môi trường làm việc chuyên nghiệp","môi trường học tập tại nhà"],
+ ["career advancement","/kəˈrɪə ədˈvɑːnsmənt/","noun phrase","Teamwork improves an individual's prospects of <b>career advancement</b>.","sự thăng tiến trong sự nghiệp","sự thay đổi nghề nghiệp"],
+ ["adaptability (n) – adaptable (adj)","/əˌdæptəˈbɪləti/","noun","Group activities enhance <b>adaptability</b> by exposing participants to different personalities.","khả năng thích nghi","khả năng ghi nhớ"],
+ ["take on different roles","/teɪk ɒn ˈdɪfrənt rəʊlz/","verb phrase","Individuals may have to <b>take on different roles</b> depending on the circumstances.","đảm nhận nhiều vai trò khác nhau","từ chối nhiều vai trò khác nhau"],
+ ["compromise","/ˈkɒmprəmaɪz/","verb / noun","Members adjust their approaches and <b>compromise</b> to achieve a goal.","thoả hiệp","tranh cãi gay gắt"],
+ ["respond constructively","/rɪˈspɒnd kənˈstrʌktɪvli/","verb phrase","Such experiences teach them to <b>respond constructively</b> to unfamiliar situations.","phản ứng tích cực, mang tính xây dựng","phản ứng tiêu cực, mang tính chỉ trích"],
+ ["empathy","/ˈempəθi/","noun","Team activities build <b>empathy</b>, as members learn to understand how others feel.","sự thấu cảm","sự ganh tị"],
+ ["resilience","/rɪˈzɪliəns/","noun","Facing failure alone helps young people build <b>resilience</b> and not give up easily.","khả năng phục hồi, sự bền bỉ","sự lười biếng, dễ nản lòng"]
+];
+let vi=0;const vDone=store.get("vdone",{});
+function vRender(){
+  const [w,ipa,pos,ex,vn,bad]=V[vi],done=vDone[vi];
+  const opts=shuf([[vn,1],[bad,0]]);
+  $("#vbox").innerHTML=`<div class="vcard"><div class="vw">${esc(w)}</div><div><span class="ipa">${esc(ipa)}</span> · <i>${esc(pos)}</i></div><div class="vex">${ex}</div>
+  ${done?`<div class="vdone">${esc(vn)} – Con ghi từ vào vở ghi từ vựng nhé!</div>`:`<div class="opts" style="max-width:640px;margin:6px auto">${opts.map(([t,k])=>`<button class="opt" data-k="${k}">${esc(t)}</button>`).join("")}</div>`}</div>`;
+  $("#vNum").textContent=(vi+1)+" / "+V.length;
+  $("#vDots").innerHTML=V.map((_,i)=>`<i class="${vDone[i]?"ok":""} ${i===vi?"cur":""}"></i>`).join("");
+}
+$("#vbox").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;if(b.dataset.k==="1"){vDone[vi]=1;store.set("vdone",vDone);ting();star();vRender()}else{b.classList.add("no","shake");b.disabled=true;oops()}});
+$("#vPrev").onclick=()=>{vi=(vi-1+V.length)%V.length;vRender()};
+$("#vNext").onclick=()=>{vi=(vi+1)%V.length;vRender()};
+vRender();
+
+mcq($("#gapQ"),[
+ {q:"Without ______, many teenagers stop revising after a few days.",o:["external supervision","career advancement","professional settings","conflict resolution"]},
+ {q:"In ______ such as offices, employees rarely work in complete isolation.",o:["professional settings","external supervision","career advancement","individual pursuits"]},
+ {q:"In a group project, students often have to ______ depending on the task.",o:["take on different roles","take full responsibility","respond constructively","cultivate self-discipline"]},
+ {q:"Self-studying for exams helps teenagers develop ______.",o:["self-discipline","empathy","collaboration","adaptability"]},
+ {q:"When working alone, individuals must ______ for the consequences of their choices.",o:["take full responsibility","take on different roles","coordinate their efforts","foster development"]},
+ {q:"Mentoring programmes can ______ by helping young staff gain new skills.",o:["foster professional development","take full responsibility for it","respond constructively to it","rely on external supervision"]},
+ {q:"Team members sometimes have to ______ in order to reach an agreement.",o:["compromise","cultivate","supervise","isolate"]},
+ {q:"Members from different departments need to ______ their efforts.",o:["coordinate","cultivate","compromise","isolate"]},
+ {q:"______ helps people understand how their teammates really feel.",o:["Empathy","Autonomy","Self-discipline","Resilience"]},
+ {q:"Failing alone and then trying again builds ______.",o:["resilience","empathy","collaboration","supervision"]},
+ {q:"Strong teamwork skills can improve a person's prospects of ______.",o:["career advancement","external supervision","self-discipline","conflict resolution"]},
+ {q:"Choosing a university major ______ helps teenagers become self-reliant.",o:["autonomously","collaboratively","constructively","frequently"]}
+],true);
+
+const WF=shuf([
+ ["Group work makes people more ","(adapt)"," to new situations.",["adaptable"]],
+ ["Solo study builds ","(discipline)",", as nobody reminds students to work.",["self-discipline"]],
+ ["They learn to make decisions ","(autonomy)"," without others' input.",["autonomously"]],
+ ["Team projects create a ","(collaborate)"," atmosphere in class.",["collaborative"]],
+ ["Working without ","(supervise)"," requires strong motivation.",["supervision"]],
+ ["","(adapt)"," is increasingly important in modern workplaces.",["adaptability"]],
+ ["Students must take full ","(responsible)"," for their choices.",["responsibility"]],
+ ["Group members must respond ","(construct)"," to disagreements.",["constructively"]]
+]);
+$("#wfQ").innerHTML=WF.map((x,i)=>`<div class="q"><div class="qt">${i+1}. ${esc(x[0])}<input class="inl" data-i="${i}" aria-label="answer ${i+1}"> <span class="vn">${esc(x[1])}</span>${esc(x[2])}</div></div>`).join("");
+$("#wfQ").addEventListener("keydown",e=>{if(e.key!=="Enter"||!e.target.matches(".inl"))return;const inp=e.target;if(inp.readOnly)return;const ok=WF[+inp.dataset.i][3].includes(norm(inp.value));if(ok){inp.classList.add("ok");inp.readOnly=true;ting();star()}else{inp.classList.add("shake");setTimeout(()=>inp.classList.remove("shake"),300);oops();toast("Chưa đúng – con thử lại nhé!")}});
+
+/* ---------- STEP 3: grammar ---------- */
+const G=[
+ {t:"1 · Concession + clear position (thesis)",c:"var(--gS)",ex:"<u>While I acknowledge that</u> individual pursuits play a fundamental role in developing personal qualities, <u>I largely agree that</u> team-based activities are more beneficial overall.",f:"While I acknowledge that + S + V, I largely agree / believe that + S + V.",n:"Nhượng bộ phía kia ở mệnh đề While, quan điểm chính nằm ở mệnh đề sau. Không dùng \"but\" sau While."},
+ {t:"2 · Rather than + V-ing",c:"var(--oS)",ex:"<u>Rather than having to accommodate</u> other people's opinions, they can evaluate different options.",f:"Rather than + V-ing, S + can / must + V.",n:"Nghĩa: thay vì… Sau \"Rather than\" ở đầu câu dùng V-ing."},
+ {t:"3 · by + V-ing (how something happens)",c:"var(--bS)",ex:"Group activities enhance adaptability <u>by exposing</u> participants to people with different personalities.",f:"S + V + O + by + V-ing …",n:"Giải thích cách thức/phương tiện. Sau giới từ \"by\" luôn là V-ing."},
+ {t:"4 · Relative adverb \"where\"",c:"var(--yS)",ex:"These skills are essential in the workplace, <u>where employees are frequently required to</u> work across departments.",f:"N (place), where + S + V …",n:"\"where\" thay cho nơi chốn + mệnh đề đầy đủ (S + V). Không dùng \"which\" khi phía sau đã đủ S + V."},
+ {t:"5 · Noun phrase that sums up the clause",c:"var(--pS)",ex:"Such experiences teach them to respond constructively to unfamiliar situations, <u>a quality that is increasingly important</u> in work environments.",f:"Clause, + a / an + N + that + V …",n:"Cụm danh từ ở cuối câu tóm tắt và đánh giá cả mệnh đề trước – giúp câu học thuật, gọn hơn."},
+ {t:"6 · Inversion with Not only … but also",c:"var(--gS)",ex:"<u>Not only could</u> the ability to collaborate lead to professional success, <u>but it also helps</u> students deal with the complexities of social life.",f:"Not only + aux (do/does/can/could) + S + V, but S + also + V.",n:"Đảo trợ động từ lên trước chủ ngữ ở vế Not only. Vế sau giữ trật tự bình thường."}
+];
+$("#gList").innerHTML=G.map((g,i)=>`<div class="gcard" style="background:${g.c}"><h3>${g.t}</h3><div class="ex">${g.ex}</div><button class="btn alt" data-f="${i}">Show formula</button><div class="hide" id="gf${i}"><div class="formula">${esc(g.f)}</div><div>${g.n}</div></div></div>`).join("");
+$("#gList").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;$("#gf"+b.dataset.f).classList.remove("hide");b.remove();tone(880,0,.15)});
+
+const EH=shuf([
+ ["Working alone helps individuals develop self-discipline , as they learn to remain commit to their objectives .","commit",["committed"]],
+ ["Rather than have to accommodate other people's opinions , they can make their own judgements .","have",["having"]],
+ ["Not only does team activities improve communication , but they also foster adaptability .","does",["do"]],
+ ["Group activities enhance adaptability by expose participants to different personalities .","expose",["exposing"]],
+ ["These skills are essential in the workplace , which employees are frequently required to work across departments .","which",["where"]],
+ ["Individuals may have to take on different roles depend on the circumstances .","depend",["depending"]],
+ ["Such experiences teaches them to respond constructively to unfamiliar situations .","teaches",["teach"]],
+ ["When people work independently , they must manage their time without rely on external supervision .","rely",["relying"]],
+ ["The ability to cooperate with others can significantly foster professional develop .","develop",["development"]],
+ ["Working alone allows individuals exercising greater autonomy in decision-making .","exercising",["to exercise"]]
+]);
+$("#ehQ").innerHTML=EH.map((x,i)=>`<div class="q" data-i="${i}"><div>${i+1}. ${x[0].split(" ").map((w,j)=>`<button class="tok" data-j="${j}">${esc(w)}</button>`).join("")}</div><div class="row hide" style="margin-top:8px"><span>Correction:</span><input class="inl" aria-label="correction"></div></div>`).join("");
+$("#ehQ").addEventListener("click",e=>{const t=e.target.closest(".tok");if(!t)return;const q=t.closest(".q");if(q.dataset.found)return;const x=EH[+q.dataset.i];
+  if(t.textContent===x[1]){t.classList.add("err");q.dataset.found=1;const r=q.querySelector(".row");r.classList.remove("hide");r.querySelector("input").focus();tone(880,0,.15)}
+  else{t.classList.add("wrong","shake");oops();setTimeout(()=>t.classList.remove("wrong","shake"),600)}});
+$("#ehQ").addEventListener("keydown",e=>{if(e.key!=="Enter"||!e.target.matches(".inl"))return;const inp=e.target,q=inp.closest(".q"),x=EH[+q.dataset.i];if(inp.readOnly)return;
+  if(x[2].includes(norm(inp.value))){inp.readOnly=true;inp.classList.add("ok");const t=q.querySelector(".tok.err");t.classList.remove("err");t.classList.add("fixed");t.textContent=x[2][0];ting();star()}
+  else{inp.classList.add("shake");setTimeout(()=>inp.classList.remove("shake"),300);oops();toast("Chưa đúng dạng – con thử lại nhé!")}});
+
+const TR=[
+ {vn:"Mặc dù tôi thừa nhận rằng các hoạt động cá nhân đóng vai trò quan trọng trong việc phát triển phẩm chất cá nhân, tôi phần lớn đồng ý rằng các hoạt động nhóm có lợi hơn.",m:"While I acknowledge that individual activities play an important role in developing personal qualities, I largely agree that team-based activities are more beneficial.",k:[["While I acknowledge",/\b(while|although) i acknowledge\b/],["play a(n important) role",/\bplay (a|an) \w* ?role\b/],["developing",/\bdeveloping\b/],["personal qualities",/\bpersonal qualities\b/],["I largely agree that",/\bi largely agree\b/],["team-based / group activities",/\b(team-based|team based|group|team) activities\b/],["more beneficial",/\bmore beneficial\b/]]},
+ {vn:"Khi làm việc một mình, con người phải tự quản lý thời gian mà không dựa vào sự giám sát bên ngoài.",m:"When working alone, people must manage their time without relying on external supervision.",k:[["When working alone",/\bwhen (working|people work|they work) (alone|independently)\b/],["manage their time",/\bmanage their (own )?time\b/],["without relying on",/\bwithout relying on\b/],["external supervision",/\bexternal supervision\b/]]},
+ {vn:"Thay vì phải dung hoà ý kiến của người khác, họ có thể tự đưa ra phán đoán và hoàn toàn chịu trách nhiệm về hậu quả.",m:"Rather than having to accommodate other people's opinions, they can make their own judgements and take full responsibility for the consequences.",k:[["Rather than having to",/\brather than having to\b/],["accommodate",/\baccommodate\b/],["other people's opinions",/\b(other people's|others') (opinions|views)\b/],["make their own judgements",/\bmake their own (judgements|judgments|decisions)\b/],["take full responsibility for",/\btake full responsibility for\b/],["consequences",/\bconsequences\b/]]},
+ {vn:"Những kỹ năng hợp tác này rất cần thiết ở nơi làm việc, nơi mà nhân viên thường xuyên phải làm việc với nhiều phòng ban.",m:"These collaborative skills are essential in the workplace, where employees are frequently required to work across departments.",k:[["collaborative skills",/\bcollaborative skills\b/],["essential",/\bessential\b/],["the workplace",/\bworkplace\b/],[", where employees",/\bwhere employees\b/],["are (frequently) required to",/\b(are|is) (frequently |often |regularly )?required to\b/],["across departments",/\b(across|with) (different |many |various )?departments\b/]]},
+ {vn:"Hoạt động nhóm giúp con người linh hoạt hơn vì họ phải đảm nhận nhiều vai trò khác nhau tuỳ theo tình huống.",m:"Team-based activities make people more flexible because they have to take on different roles depending on the situation.",k:[["team-based / group activities",/\b(team-based|team based|group|team) activities\b/],["more flexible",/\bmore (flexible|adaptable)\b/],["take on different roles",/\btake on (different|various|multiple) roles\b/],["depending on",/\bdepending on\b/],["situation / circumstances",/\b(situation|circumstances)\b/]]},
+ {vn:"Khả năng hợp tác không những giúp con người thành công trong sự nghiệp mà còn giúp họ đối phó với sự phức tạp của đời sống xã hội.",m:"Not only does the ability to collaborate help people succeed in their careers, but it also helps them deal with the complexities of social life.",k:[["Not only does",/\bnot only (does|can|could)\b/],["the ability to collaborate",/\bthe ability to (collaborate|cooperate)\b/],["help … succeed",/\bhelp (people |them )?(to )?succeed\b/],["but it also helps",/\bbut it also helps?\b/],["deal with",/\b(deal|cope) with\b/],["the complexities of social life",/\bcomplexit(y|ies) of social life\b/]]}
+];
+$("#trQ").innerHTML=TR.map((x,i)=>`<div class="q" data-i="${i}"><div class="qt">${i+1}. ${esc(x.vn)}</div><textarea class="tr" aria-label="translation ${i+1}"></textarea><div class="row" style="margin-top:8px"><button class="btn" data-chk="${i}">Check</button><button class="btn alt hide" data-mod="${i}">Show model</button></div><div class="chips"></div><div class="model hide"><b>Model:</b> ${esc(x.m)}</div></div>`).join("");
+$("#trQ").addEventListener("click",e=>{
+  const c=e.target.closest("[data-chk]"),m=e.target.closest("[data-mod]");
+  if(c){const q=c.closest(".q"),x=TR[+c.dataset.chk],txt=" "+norm(q.querySelector("textarea").value)+" ";
+    if(txt.trim().split(" ").length<5){toast("Con viết cả câu rồi hãy Check nhé!");return}
+    const res=x.k.map(([l,r])=>[l,r.test(txt)]);const n=res.filter(r=>r[1]).length;
+    q.querySelector(".chips").innerHTML=res.map(([l,ok])=>`<span class="chip ${ok?"ok":""}">${ok?"✓ ":""}${esc(l)}</span>`).join("")+`<span class="chip">${n}/${res.length}</span>`;
+    q.querySelector("[data-mod]").classList.remove("hide");
+    if(n===res.length&&!q.dataset.done){q.dataset.done=1;win();star(2);toast("Tuyệt vời! +2 sao")}else if(n<res.length)oops();}
+  if(m){m.closest(".q").querySelector(".model").classList.remove("hide")}
+});
+
+const WO=[
+ "Such abilities are particularly valuable in situations that demand initiative .",
+ "Not only does teamwork build communication skills , but it also fosters adaptability .",
+ "Individuals may have to take on different roles depending on the circumstances .",
+ "While I acknowledge the value of solo activities , I largely agree with this statement ."
+];
+$("#woQ").innerHTML=WO.map((s,i)=>`<div class="q" data-i="${i}"><div class="qt">Sentence ${i+1}</div><div class="line"></div><div class="bank">${shuf(s.split(" ").map((w,j)=>[w,j])).map(([w,j])=>`<button class="wc" data-j="${j}">${esc(w)}</button>`).join("")}</div><button class="btn" data-wo="${i}">Check</button></div>`).join("");
+$("#woQ").addEventListener("click",e=>{const w=e.target.closest(".wc"),b=e.target.closest("[data-wo]");
+  if(w){const q=w.closest(".q");if(q.dataset.done)return;const into=w.parentElement.classList.contains("bank")?q.querySelector(".line"):q.querySelector(".bank");into.appendChild(w);tone(660,0,.08)}
+  if(b){const q=b.closest(".q");if(q.dataset.done)return;const got=[...q.querySelectorAll(".line .wc")].map(x=>x.textContent).join(" ");
+    if(got===WO[+b.dataset.wo]){q.dataset.done=1;b.remove();q.querySelector(".line").style.borderColor="var(--g)";q.querySelector(".line").style.background="var(--gS)";win();star(2)}
+    else{q.querySelector(".line").classList.add("shake");setTimeout(()=>q.querySelector(".line").classList.remove("shake"),300);oops();toast("Chưa đúng thứ tự – con thử lại nhé!")}}});
+
+/* ---------- STEP 4: samples ---------- */
+const FN={Paraphrase:"#4A93D6",Thesis:"#2f6fb0",Topic:"#EE7D45","Main idea":"#EA7486",Explain:"#4E9A6B",Example:"#9a6bd1",Result:"#c99212",Link:"#2c8c8c",Conclude:"#5b6476"};
+const FNV={Paraphrase:"viết lại đề",Thesis:"nêu quan điểm",Topic:"câu chủ đề",
+ "Main idea":"ý chính",Explain:"giải thích",Example:"ví dụ",Result:"kết quả",Link:"liên hệ thực tế",Conclude:"kết luận"};
+const S=[
+ {title:"Sample 1 – Thầy Độ (Agree)",paras:[
+  ["Introduction",[
+   ["Paraphrase","It is often argued that participating in group activities equips individuals with more valuable life skills than engaging in activities independently.","Người ta thường cho rằng tham gia hoạt động nhóm trang bị cho mỗi người những kỹ năng sống giá trị hơn so với tự mình tham gia các hoạt động.",""],
+   ["Thesis","While I acknowledge that individual pursuits play a fundamental role in developing personal qualities, I largely agree that team-based activities are more beneficial overall, particularly because they foster collaboration and adaptability.","Dù thừa nhận hoạt động cá nhân đóng vai trò nền tảng trong việc phát triển phẩm chất cá nhân, tôi phần lớn đồng ý rằng hoạt động nhóm có lợi hơn, đặc biệt vì chúng thúc đẩy sự hợp tác và khả năng thích nghi.","While"]]],
+  ["Body 1 – concession",[
+   ["Topic","Admittedly, individual activities play a crucial role in developing the personal qualities required for individuals to become self-reliant and responsible.","Phải thừa nhận rằng hoạt động cá nhân đóng vai trò quan trọng trong việc phát triển những phẩm chất cần thiết để con người trở nên tự lập và có trách nhiệm.","Admittedly"],
+   ["Main idea","One key benefit is that undertaking tasks independently helps cultivate self-discipline.","Một lợi ích then chốt là tự mình thực hiện nhiệm vụ giúp rèn luyện tính kỷ luật.","One key benefit is that"],
+   ["Explain","When people undertake tasks independently, they must manage their time, maintain motivation and overcome difficulties without relying on external supervision.","Khi tự làm việc, con người phải tự quản lý thời gian, duy trì động lực và vượt qua khó khăn mà không dựa vào sự giám sát bên ngoài.","When"],
+   ["Result","This process helps them develop self-discipline, as they learn to remain committed to their objectives even in the absence of peer guidance or encouragement.","Quá trình này giúp họ phát triển tính kỷ luật, vì họ học cách kiên định với mục tiêu ngay cả khi không có sự hướng dẫn hay động viên của bạn bè.","This process"],
+   ["Main idea","Furthermore, working alone allows individuals to exercise greater autonomy in decision-making.","Hơn nữa, làm việc một mình cho phép mỗi người tự chủ hơn trong việc ra quyết định.","Furthermore"],
+   ["Explain","Rather than having to accommodate other people's opinions, they can evaluate different options, make their own judgements and take full responsibility for the consequences.","Thay vì phải dung hoà ý kiến người khác, họ có thể cân nhắc các lựa chọn, tự đưa ra phán đoán và hoàn toàn chịu trách nhiệm về hậu quả.","Rather than"],
+   ["Link","Such abilities are particularly valuable in situations that demand initiative and independent problem-solving.","Những khả năng như vậy đặc biệt có giá trị trong các tình huống đòi hỏi sự chủ động và tự giải quyết vấn đề.","Such"]]],
+  ["Body 2 – main side",[
+   ["Topic","However, I would argue that team-based activities prepare students with a broader range of skills, specifically for the interpersonal demands of everyday life and professional settings.","Tuy nhiên, tôi cho rằng hoạt động nhóm trang bị cho học sinh nhiều kỹ năng hơn, đặc biệt cho những đòi hỏi về giao tiếp trong đời sống hằng ngày và môi trường làm việc chuyên nghiệp.","However"],
+   ["Main idea","First, working towards a shared objective requires participants to communicate effectively, coordinate their efforts and respect differing perspectives.","Thứ nhất, cùng hướng tới một mục tiêu chung đòi hỏi các thành viên giao tiếp hiệu quả, phối hợp nỗ lực và tôn trọng những quan điểm khác nhau.","First"],
+   ["Link","These collaborative skills are essential in the workplace, where employees are frequently required to work across departments, contribute to big projects and negotiate solutions to complex problems.","Những kỹ năng hợp tác này rất cần thiết ở nơi làm việc, nơi nhân viên thường xuyên phải làm việc liên phòng ban, đóng góp vào dự án lớn và thương lượng giải pháp cho vấn đề phức tạp.","These"],
+   ["Result","Hence, the ability to cooperate with others can significantly foster professional development and improve an individual's prospects of career advancement.","Vì vậy, khả năng hợp tác có thể thúc đẩy đáng kể sự phát triển chuyên môn và cải thiện triển vọng thăng tiến của mỗi người.","Hence"],
+   ["Main idea","Another reason is that group activities enhance adaptability by exposing participants to people with different personalities, working styles and expectations.","Một lý do khác là hoạt động nhóm nâng cao khả năng thích nghi bằng cách cho các thành viên tiếp xúc với người có tính cách, phong cách làm việc và kỳ vọng khác nhau.","Another reason is that"],
+   ["Explain","Individuals may have to take on different roles depending on the circumstances, adjust their approaches when there are disagreements and compromise to achieve a goal.","Mỗi người có thể phải đảm nhận nhiều vai trò tuỳ hoàn cảnh, điều chỉnh cách làm khi có bất đồng và thoả hiệp để đạt mục tiêu.",""],
+   ["Result","Such experiences teach them to respond constructively to unfamiliar situations, a quality that is increasingly important in work environments.","Những trải nghiệm như vậy dạy họ ứng xử tích cực trước tình huống lạ, một phẩm chất ngày càng quan trọng trong môi trường làm việc.","Such"]]],
+  ["Conclusion",[
+   ["Conclude","In conclusion, although individual activities are effective in developing self-discipline and autonomous decision-making, I believe that team-based activities are more valuable in the long term.","Tóm lại, dù hoạt động cá nhân hiệu quả trong việc rèn tính kỷ luật và tự ra quyết định, tôi tin rằng hoạt động nhóm có giá trị hơn về lâu dài.","In conclusion"],
+   ["Conclude","Not only could the ability to collaborate with others and adapt to changing circumstances lead to professional success, but it also helps students deal with the complexities of social life.","Khả năng hợp tác và thích nghi với hoàn cảnh thay đổi không chỉ có thể dẫn tới thành công trong công việc mà còn giúp học sinh đối phó với sự phức tạp của đời sống xã hội.","Not only"]]]],
+  q:[
+   {q:"What is the writer's position?",o:["Agree – team activities teach more","Disagree – both are equally useful","Agree – solo activities teach more","No clear position is given"],w:"\"I largely agree that team-based activities are more beneficial overall\" – quan điểm rõ ràng, giữ đến kết bài."},
+   {q:"Why does Body 1 discuss individual activities?",o:["To concede the other side first","To change the writer's position","To add a second reason to agree","To summarise the whole essay"],w:"\"Admittedly\" báo hiệu nhượng bộ – thừa nhận phía kia trước khi phản biện ở Body 2."},
+   {q:"Which word turns the essay back to the writer's main side?",o:["However","Furthermore","Hence","Admittedly"],w:"\"However, I would argue that…\" mở đầu Body 2 – phía con thật sự ủng hộ."},
+   {q:"How does Body 2 develop each main idea?",o:["Explanation, then a link to work","A statistic, then an expert quote","A personal story, then a question","A definition, then a counter-argument"],w:"Mỗi ý: giải thích → liên hệ công việc/cuộc sống → kết quả (Hence…, Such experiences…)."}
+  ]},
+ {title:"Sample 2 – IELTS 1984 (Disagree)",paras:[
+  ["Introduction",[
+   ["Paraphrase","Opinions are divided on whether participants can better acquire life skills through team-based activities rather than individual ones.","Có nhiều ý kiến khác nhau về việc liệu người tham gia có học kỹ năng sống tốt hơn qua hoạt động nhóm thay vì hoạt động cá nhân hay không.",""],
+   ["Thesis","While I understand the rationale of those holding this view, I believe that solo activities offer equally valuable opportunities for developing essential life skills.","Dù hiểu lý lẽ của những người có quan điểm này, tôi tin rằng hoạt động cá nhân mang lại cơ hội có giá trị ngang bằng để phát triển kỹ năng sống thiết yếu.","While"]]],
+  ["Body 1 – concession",[
+   ["Topic","Admittedly, group activities can equip people with essential skills such as cooperation and adaptability.","Phải thừa nhận rằng hoạt động nhóm có thể trang bị cho con người những kỹ năng thiết yếu như hợp tác và thích nghi.","Admittedly"],
+   ["Main idea","Regarding the former, these activities foster professional development early since communication and planning strategies with other teammates are constantly involved.","Về kỹ năng thứ nhất, các hoạt động này thúc đẩy phát triển chuyên môn từ sớm vì việc giao tiếp và lên kế hoạch với đồng đội diễn ra liên tục.","Regarding the former"],
+   ["Example","For example, in school group presentations, members must meet to divide tasks, decide on the content, and rehearse together before presenting.","Ví dụ, khi thuyết trình nhóm ở trường, các thành viên phải gặp nhau để chia việc, thống nhất nội dung và tập dượt trước khi trình bày.","For example"],
+   ["Result","Thanks to this, students learn how to communicate clearly and organize tasks with others, which are valuable skills in professional settings.","Nhờ đó, học sinh học cách giao tiếp rõ ràng và tổ chức công việc cùng người khác – những kỹ năng có giá trị trong môi trường làm việc chuyên nghiệp.","Thanks to this"],
+   ["Main idea","In addition, working with others also teaches people how to take on different roles depending on the situation.","Ngoài ra, làm việc cùng người khác còn dạy con người cách đảm nhận nhiều vai trò khác nhau tuỳ tình huống.","In addition"],
+   ["Example","For instance, in group assignments, students may need to support struggling teammates and find solutions to unexpected problems.","Chẳng hạn, trong bài tập nhóm, học sinh có thể phải hỗ trợ bạn đang gặp khó khăn và tìm giải pháp cho các vấn đề bất ngờ.","For instance"],
+   ["Result","This helps students develop multiple skills and become more flexible, helping them adapt to future workplaces where employees rarely have fixed roles.","Điều này giúp học sinh phát triển nhiều kỹ năng và linh hoạt hơn, giúp các em thích nghi với nơi làm việc tương lai – nơi nhân viên hiếm khi có vai trò cố định.","This"]]],
+  ["Body 2 – main side",[
+   ["Topic","However, I would argue that solo activities play an equally significant role in teaching people crucial life skills, including self-discipline and decision-making.","Tuy nhiên, tôi cho rằng hoạt động cá nhân đóng vai trò quan trọng không kém trong việc dạy kỹ năng sống, bao gồm tính kỷ luật và khả năng ra quyết định.","However"],
+   ["Main idea","First, constantly handling tasks alone requires self-motivation, which is essential for achieving goals without external supervision, such as self-studying for exams or undertaking personal projects.","Thứ nhất, thường xuyên tự xử lý công việc đòi hỏi động lực tự thân – điều thiết yếu để đạt mục tiêu khi không có ai giám sát, như tự ôn thi hay thực hiện dự án cá nhân.","First"],
+   ["Explain","When working alone, there is no one to remind individuals to keep going, which means they must constantly push themselves to achieve the desired outcomes.","Khi làm một mình, không ai nhắc nhở để tiếp tục, nghĩa là họ phải liên tục tự thúc đẩy bản thân để đạt kết quả mong muốn.","When"],
+   ["Main idea","Beyond self-discipline, working alone also encourages people to make decisions autonomously without relying on others’ input.","Ngoài tính kỷ luật, làm việc một mình còn khuyến khích con người tự chủ ra quyết định mà không dựa vào ý kiến người khác.","Beyond self-discipline"],
+   ["Result","This process develops critical thinking as people learn to take full responsibility for their decisions, which is necessary for leadership roles.","Quá trình này phát triển tư duy phản biện vì con người học cách hoàn toàn chịu trách nhiệm cho quyết định của mình – điều cần thiết cho vai trò lãnh đạo.","This process"]]],
+  ["Conclusion",[
+   ["Conclude","In conclusion, while group or team activities can help people be more collaborative and adaptable, I am convinced that individual activities equally enable people to acquire necessary skills in life, particularly self-discipline and decision-making.","Tóm lại, dù hoạt động nhóm giúp con người hợp tác và thích nghi tốt hơn, tôi tin chắc rằng hoạt động cá nhân cũng giúp con người có được những kỹ năng sống cần thiết không kém, đặc biệt là tính kỷ luật và khả năng ra quyết định.","In conclusion"]]]],
+  q:[
+   {q:"What is the writer's position?",o:["Disagree – solo is equally valuable","Agree – team activities teach more","Agree – solo activities teach more","No clear position is given"],w:"\"Equally valuable\" nghĩa là hoạt động nhóm <i>không</i> quan trọng hơn → disagree với nhận định của đề."},
+   {q:"What does \"Regarding the former\" refer to?",o:["cooperation","adaptability","self-discipline","decision-making"],w:"\"the former\" = cái được nhắc trước trong cặp \"cooperation and adaptability\"."},
+   {q:"What makes Body 1 of this sample easy to believe?",o:["Concrete school examples","Statistics from research","Quotes from famous experts","The writer's own childhood"],w:"\"For example, in school group presentations…\", \"For instance, in group assignments…\" – ví dụ gần gũi với học sinh."},
+   {q:"Which skill does this writer link to leadership roles?",o:["Taking responsibility for decisions","Rehearsing presentations together","Supporting struggling teammates","Dividing tasks between members"],w:"Câu cuối Body 2: học cách chịu trách nhiệm cho quyết định → cần cho vai trò lãnh đạo."}
+  ]}
+];
+const VOC=["team-based activities","individual activities","individual pursuits","individual ones","solo activities","self-discipline","external supervision","autonomy","autonomously","autonomous","take full responsibility","collaborative","collaboration","adaptability","adaptable","professional settings","professional development","take on different roles","self-reliant","cultivate","accommodate","coordinate their efforts","career advancement","compromise","respond constructively"].sort((a,b)=>b.length-a.length);
+const VRX=new RegExp("\\b("+VOC.map(v=>v.replace(/[-]/g,"\\-")).join("|")+")\\b","gi");
+let cur=0;
+function markup(t,l){let h=esc(t).replace(VRX,'<mark class="v">$1</mark>');if(l){const e=esc(l);if(h.startsWith(e))h='<mark class="l">'+e+"</mark>"+h.slice(e.length);else h=h.replace(e,'<mark class="l">'+e+"</mark>")}return h}
+function renderSample(){
+  const s=S[cur];$("#smTitle").textContent=s.title;let k=0;
+  $("#essay").innerHTML=s.paras.map(([lab,ss])=>`<p><span class="plab">${esc(lab)}</span>${ss.map(x=>`<span class="sen" data-k="${k++}" style="--fc:${FN[x[0]]}">${markup(x[1],x[3])}</span>`).join(" ")}</p>`).join("");
+  $("#side").innerHTML=`<b>Click any sentence</b><p class="vn">Con bấm vào một câu bất kỳ để xem chức năng của câu và nghĩa tiếng Việt.</p>`;
+  mcqReset();
+}
+function mcqReset(){const box=$("#smQ"),n=box.cloneNode(false);box.replaceWith(n);mcq(n,S[cur].q)}
+$("#legend").innerHTML=Object.keys(FN).map(f=>`<span style="--fc:${FN[f]}">${f}</span>`).join("");
+$("#essay").addEventListener("click",e=>{const sp=e.target.closest(".sen");if(!sp)return;$$(".sen.sel").forEach(x=>x.classList.remove("sel"));sp.classList.add("sel");
+  const all=S[cur].paras.flatMap(p=>p[1]),x=all[+sp.dataset.k];
+  $("#side").innerHTML=`<span class="ftag" style="background:${FN[x[0]]}">${esc(x[0])} · ${esc(FNV[x[0]])}</span><p style="margin:0 0 8px">${esc(x[2])}</p>${x[3]?`<p class="vn" style="margin:0">Linker: <b>${esc(x[3])}</b></p>`:""}`;tone(880,0,.1)});
+$("#tFn").onchange=e=>$("#essay").classList.toggle("fn",e.target.checked);
+$("#tV").onchange=e=>$("#essay").classList.toggle("hv",e.target.checked);
+$("#tL").onchange=e=>$("#essay").classList.toggle("hl",e.target.checked);
+$("#smSeg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#smSeg button").forEach(x=>x.classList.toggle("on",x===b));const s=+b.dataset.s;
+  $("#smBody").classList.toggle("hide",s===2);$("#cmpBody").classList.toggle("hide",s!==2);
+  if(s===2){$("#smTitle").textContent="Compare the two samples"}else{cur=s;renderSample()}});
+renderSample();
+
+/* ---------- STEP 5: writing ---------- */
+const box=$("#essayBox"),plans=[0,1,2,3,4].map(i=>$("#p"+i));
+box.value=store.get("essay","");$("#stName").value=store.get("name","");plans.forEach((p,i)=>p.value=store.get("p"+i,""));
+const TW=[["team-based","team-based"],["individual / solo activities","(individual|solo) activities"],["self-discipline","self-discipline"],["external supervision","external supervision"],["autonomously / autonomy","autonom(y|ous|ously)"],["take full responsibility","take full responsibility"],["self-reliant","self-reliant"],["cultivate","cultivat(e|es|ed|ing)"],["collaborative","collaborative"],["coordinate","coordinat(e|es|ed|ing)"],["foster","foster(s|ed|ing)?"],["professional settings","professional settings"],["career advancement","career advancement"],["adaptability / adaptable","adaptab(ility|le)"],["take on different roles","tak(e|es|ing) on (different|various|multiple) roles"],["compromise","compromis(e|es|ed|ing)"],["constructively","constructively"],["empathy","empathy"],["resilience","resilien(ce|t)"]].map(([l,r])=>[l,new RegExp("\\b"+r+"\\b","i")]);
+function upd(){
+  const t=box.value,w=(t.trim().match(/[A-Za-zÀ-ỹ0-9’'-]+/g)||[]).length,pc=t.split(/\n\s*\n|\n/).filter(x=>x.trim()).length;
+  $("#wN").textContent=w;const bar=$("#wBar");bar.style.width=Math.min(100,w/250*100)+"%";bar.style.background=w>=250?(w>320?"var(--y)":"var(--g)"):"var(--o)";
+  const used=TW.filter(x=>x[1].test(t));$("#vU").textContent=used.length;
+  $("#vChips").innerHTML=TW.map(x=>`<span class="chip ${x[1].test(t)?"ok":""}">${esc(x[0])}</span>`).join("");
+  const low=t.toLowerCase();
+  const C=[["At least 250 words",w>=250],["4 paragraphs (intro, 2 bodies, conclusion)",pc>=4],["A clear position (agree / disagree / believe)",/\b(agree|disagree|i believe|i am convinced|i would argue)\b/.test(low)],["No \"partly agree\"",w>0&&!/\bpartly (agree|disagree)\b/.test(low)],["Concession signal (While / Admittedly / Although)",/\b(while|admittedly|although)\b/.test(low)],["Ends with \"In conclusion\"",/\bin conclusion\b/.test(low)],["At least 6 target words",used.length>=6]];
+  $("#ck").innerHTML=C.map(([l,ok])=>`<li class="${ok?"ok":""}">${esc(l)}</li>`).join("");
+}
+let sv;box.addEventListener("input",()=>{upd();clearTimeout(sv);sv=setTimeout(()=>{store.set("essay",box.value);$("#saved").textContent="Saved on this device"},600)});
+$("#stName").addEventListener("input",e=>store.set("name",e.target.value));
+plans.forEach((p,i)=>p.addEventListener("input",()=>store.set("p"+i,p.value)));
+upd();
+$("#clrEs").onclick=()=>{const b=$("#clrEs");if(b.dataset.c){box.value="";store.set("essay","");upd();b.textContent="Clear";delete b.dataset.c}else{b.dataset.c=1;b.textContent="Click again to clear";setTimeout(()=>{b.textContent="Clear";delete b.dataset.c},2500)}};
+$("#copyEs").onclick=async()=>{const name=$("#stName").value.trim();const txt=(name?name+"\n":"")+"Words: "+$("#wN").textContent+"\n\n"+box.value;try{await navigator.clipboard.writeText(txt);toast("Đã copy – con dán vào tin nhắn gửi Thầy nhé!")}catch(e){toast("Trình duyệt không cho copy – con chụp màn hình gửi Thầy nhé.")}};
+let left=store.get("tleft",2400),tick=null;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+$("#tm").textContent=fmt(left);
+$("#tmBtn").onclick=()=>{const b=$("#tmBtn");if(tick){clearInterval(tick);tick=null;b.textContent="Start";return}
+  if(left<=0)left=2400;b.textContent="Pause";tick=setInterval(()=>{left--;store.set("tleft",left);$("#tm").textContent=fmt(left);if(left<=3&&left>0)ting();if(left<=0){clearInterval(tick);tick=null;b.textContent="Restart";win();toast("Hết 40 phút! Con đọc lại và sửa lỗi nhé.")}},1000)};
+
+/* ---------- no copy / paste / auto-correct ---------- */
+function lockFields(){$$("input:not([type=checkbox]),textarea").forEach(el=>{el.setAttribute("spellcheck","false");el.setAttribute("autocomplete","off");el.setAttribute("autocorrect","off");el.setAttribute("autocapitalize","off");el.setAttribute("data-gramm","false");el.setAttribute("data-gramm_editor","false");el.setAttribute("data-enable-grammarly","false");el.setAttribute("data-lt-active","false");el.spellcheck=false})}
+lockFields();
+const block=e=>{e.preventDefault();toast("Thầy Độ không cho copy/paste – con tự gõ nhé!")};
+["copy","cut","paste","drop","dragstart"].forEach(ev=>document.addEventListener(ev,block,true));
+document.addEventListener("contextmenu",e=>e.preventDefault(),true);
+document.addEventListener("keydown",e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&["c","v","x"].includes(k)){block(e)}if(e.shiftKey&&k==="insert")block(e)},true);
+document.addEventListener("beforeinput",e=>{if(["insertFromPaste","insertFromDrop","insertFromYank","insertReplacementText","insertFromPasteAsQuotation"].includes(e.inputType))block(e)},true);
+
+go(store.get("step","s1"));
+}
+</script>
+</body>
+</html>
