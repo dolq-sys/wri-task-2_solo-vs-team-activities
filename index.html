@@ -334,7 +334,7 @@ table.cmp th{background:#f7f8fb}
     <div class="wgrid">
       <div>
         <textarea id="essayBox" class="essayBox" aria-label="Your essay"></textarea>
-        <div class="row" style="margin-top:10px"><button class="btn g" id="copyEs">Copy bài để gửi Thầy</button><button class="btn alt" id="clrEs">Clear</button><span class="vn" id="saved"></span></div>
+        <div class="row" style="margin-top:10px"><button class="btn g" id="sendEs">Nộp bài cho Thầy Độ</button><button class="btn alt" id="clrEs">Clear</button><span class="vn" id="saved"></span></div>
       </div>
       <aside class="side">
         <div class="big" id="wN">0</div><div style="font-weight:600;margin-bottom:6px">words · aim for 250–300</div>
@@ -627,7 +627,31 @@ $("#stName").addEventListener("input",e=>store.set("name",e.target.value));
 plans.forEach((p,i)=>p.addEventListener("input",()=>store.set("p"+i,p.value)));
 upd();
 $("#clrEs").onclick=()=>{const b=$("#clrEs");if(b.dataset.c){box.value="";store.set("essay","");upd();b.textContent="Clear";delete b.dataset.c}else{b.dataset.c=1;b.textContent="Click again to clear";setTimeout(()=>{b.textContent="Clear";delete b.dataset.c},2500)}};
-$("#copyEs").onclick=async()=>{const name=$("#stName").value.trim();const txt=(name?name+"\n":"")+"Words: "+$("#wN").textContent+"\n\n"+box.value;try{await navigator.clipboard.writeText(txt);toast("Đã copy – con dán vào tin nhắn gửi Thầy nhé!")}catch(e){toast("Trình duyệt không cho copy – con chụp màn hình gửi Thầy nhé.")}};
+/* ---------- submit to Google Sheet ---------- */
+const WEB_APP_URL="https://script.google.com/macros/s/AKfycbwA5pTtQySE2obZBlKq362qW9_VY5HiF2bUszDu1L4ofU_z3i-p0w9NwQvb165MmZ1Ifg/exec";
+let tries=store.get("tries",0),leaves=store.get("leaves",0);const t0=Date.now(),spent0=store.get("spent",0);
+document.addEventListener("visibilitychange",()=>{if(document.hidden){leaves++;store.set("leaves",leaves)}});
+setInterval(()=>store.set("spent",spent0+Math.round((Date.now()-t0)/1000)),5000);
+$("#sendEs").onclick=async()=>{
+  const b=$("#sendEs"),name=$("#stName").value.trim(),w=+$("#wN").textContent;
+  if(!name){toast("Con điền tên vào ô Your name trước nhé!");$("#stName").focus();return}
+  if(w<50){toast("Bài viết còn quá ngắn – con viết tiếp rồi nộp nhé!");return}
+  if(!b.dataset.c){b.dataset.c=1;b.textContent="Bấm lần nữa để nộp";setTimeout(()=>{if(b.dataset.c==="1"){b.textContent="Nộp bài cho Thầy Độ";delete b.dataset.c}},3000);return}
+  b.dataset.c="2";b.disabled=true;b.textContent="Đang nộp…";
+  const n=s=>document.querySelectorAll(s).length;
+  const attempt=store.get("attempt",0)+1;
+  const payload={name,attempt,words:w,paras:box.value.split(/\n/).filter(x=>x.trim()).length,essay:box.value,
+    plan:plans.map(p=>p.value),stars,
+    vocabUsed:TW.filter(x=>x[1].test(box.value)).map(x=>x[0]),
+    checklist:[...document.querySelectorAll("#ck li")].map(li=>(li.classList.contains("ok")?"✓ ":"✗ ")+li.textContent),
+    progress:{"Từ vựng (học)":Object.keys(vDone).length+"/"+V.length,"Điền từ":n("#gapQ .q[data-done]")+"/12","Chia dạng từ":n("#wfQ .inl.ok")+"/8","Error hunt":n("#ehQ .tok.fixed")+"/10","Dịch câu":n("#trQ .q[data-done]")+"/6","Sắp xếp câu":n("#woQ .q[data-done]")+"/4"},
+    translations:TR.map((x,i)=>({vn:x.vn,text:document.querySelectorAll("#trQ textarea")[i].value,model:x.m})),
+    writeTimer:fmt(2400-left),minutes:Math.round(store.get("spent",0)/60),pasteTries:tries,tabLeaves:leaves};
+  try{await fetch(WEB_APP_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+    store.set("attempt",attempt);win();b.textContent="Đã nộp lần "+attempt+" ✓";toast("Đã nộp bài cho Thầy Độ! Con có thể sửa và nộp lại.");
+    setTimeout(()=>{b.disabled=false;b.textContent="Nộp lại";delete b.dataset.c},4000)}
+  catch(e){oops();b.disabled=false;b.textContent="Nộp bài cho Thầy Độ";delete b.dataset.c;toast("Chưa nộp được – con kiểm tra mạng rồi thử lại nhé.")}
+};
 let left=store.get("tleft",2400),tick=null;
 const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
 $("#tm").textContent=fmt(left);
@@ -637,7 +661,7 @@ $("#tmBtn").onclick=()=>{const b=$("#tmBtn");if(tick){clearInterval(tick);tick=n
 /* ---------- no copy / paste / auto-correct ---------- */
 function lockFields(){$$("input:not([type=checkbox]),textarea").forEach(el=>{el.setAttribute("spellcheck","false");el.setAttribute("autocomplete","off");el.setAttribute("autocorrect","off");el.setAttribute("autocapitalize","off");el.setAttribute("data-gramm","false");el.setAttribute("data-gramm_editor","false");el.setAttribute("data-enable-grammarly","false");el.setAttribute("data-lt-active","false");el.spellcheck=false})}
 lockFields();
-const block=e=>{e.preventDefault();toast("Thầy Độ không cho copy/paste – con tự gõ nhé!")};
+const block=e=>{e.preventDefault();tries++;store.set("tries",tries);toast("Thầy Độ không cho copy/paste – con tự gõ nhé!")};
 ["copy","cut","paste","drop","dragstart"].forEach(ev=>document.addEventListener(ev,block,true));
 document.addEventListener("contextmenu",e=>e.preventDefault(),true);
 document.addEventListener("keydown",e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&["c","v","x"].includes(k)){block(e)}if(e.shiftKey&&k==="insert")block(e)},true);
